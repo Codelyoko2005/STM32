@@ -1,0 +1,6 @@
+../Src/main.c:16:6:CLK_Config	2
+../Src/main.c:30:6:GPIO_Config	1
+../Src/main.c:37:6:USART2_Config	1
+../Src/main.c:49:6:SystemTick_Config	1
+../Src/main.c:55:6:Delay_Ms	3
+../Src/main.c:61:5:main	3

@@ -1,0 +1,5 @@
+../Src/main.c:14:6:CLK_config	3
+../Src/main.c:31:6:TIM3_config	1
+../Src/main.c:61:6:GPIO_config	1
+../Src/main.c:71:6:NVIC_config	1
+../Src/main.c:84:5:main	1

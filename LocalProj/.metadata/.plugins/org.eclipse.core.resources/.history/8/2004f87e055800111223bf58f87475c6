@@ -1,0 +1,16 @@
+
+
+#include <stdint.h>
+
+#include "stm32f10x.h"
+
+
+void CLK_Config(void);
+void SystemTick_Config(void);
+void GPIO_Config(void);
+void USART_Config(void);
+
+int main(void){
+
+	for(;;);
+}

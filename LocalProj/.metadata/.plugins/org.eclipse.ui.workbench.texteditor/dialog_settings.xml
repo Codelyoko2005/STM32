@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="false"/>
+	<list key="searchhistory">
+		<item value="~"/>
+		<item value="AHBPERIPH_BASE"/>
+		<item value="RCC_BASE"/>
+		<item value="reset"/>
+		<item value="LOAD"/>
+		<item value="SystemCoreClock"/>
+		<item value="systick"/>
+		<item value="system"/>
+	</list>
+</section>

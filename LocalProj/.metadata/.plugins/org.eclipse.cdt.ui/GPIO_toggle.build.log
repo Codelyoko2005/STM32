@@ -1,0 +1,20 @@
+14:45:11 **** Build of configuration Debug for project GPIO_toggle ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/GPIO_toggle/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/GPIO_toggle/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/GPIO_toggle/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "GPIO_toggle.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\lvh\Local\ST\LocalProj\GPIO_toggle\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="GPIO_toggle.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: GPIO_toggle.elf
+ 
+arm-none-eabi-size  GPIO_toggle.elf 
+arm-none-eabi-objdump -h -S GPIO_toggle.elf  > "GPIO_toggle.list"
+   text	   data	    bss	    dec	    hex	filename
+   1376	      4	   1564	   2944	    b80	GPIO_toggle.elf
+arm-none-eabi-objcopy  -O ihex GPIO_toggle.elf  "GPIO_toggle.hex"
+Finished building: default.size.stdout
+ 
+Finished building: GPIO_toggle.hex
+ 
+Finished building: GPIO_toggle.list
+ 
+
+14:45:12 Build Finished. 0 errors, 0 warnings. (took 706ms)
+

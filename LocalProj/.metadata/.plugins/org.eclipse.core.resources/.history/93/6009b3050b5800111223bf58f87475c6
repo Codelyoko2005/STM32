@@ -1,0 +1,28 @@
+
+
+#include <stdint.h>
+
+#include "stm32f10x.h"
+
+
+void CLK_Config(void);
+void SystemTick_Config(void);
+void GPIO_Config(void);
+void USART_Config(void);
+
+
+void CLK_Config(){
+	if(!(RCC->CR & 0x00000002)){
+		RCC->CR |= 0x00000001;
+		while(!(RCC->CR & 0x00000002));
+	}
+	RCC->CFGR &= (uint32_t)~(0x03<<0);	//HSI selected as system clock
+	RCC->CR &= (uint32_t)~(1<<16);	//disable HSE
+
+
+}
+
+int main(void){
+
+	for(;;);
+}

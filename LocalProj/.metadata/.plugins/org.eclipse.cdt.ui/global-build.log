@@ -1,0 +1,174 @@
+12:54:04 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/sysmem.o"
+In file included from ../Src/main.c:5:
+C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x/stm32f10x.h:95:3: error: #error "Please select first the target STM32F10x device used in your application (in stm32f10x.h file)"
+   95 |  #error "Please select first the target STM32F10x device used in your application (in stm32f10x.h file)"
+      |   ^~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+12:54:51 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/sysmem.o"
+In file included from ../Src/main.c:5:
+C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x/stm32f10x.h:95:3: error: #error "Please select first the target STM32F10x device used in your application (in stm32f10x.h file)"
+   95 |  #error "Please select first the target STM32F10x device used in your application (in stm32f10x.h file)"
+      |   ^~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+12:55:17 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "UART_Reg.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\lvh\Local\ST\LocalProj\UART_Reg\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_Reg.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_Reg.elf
+ 
+arm-none-eabi-size  UART_Reg.elf 
+arm-none-eabi-objdump -h -S UART_Reg.elf  > "UART_Reg.list"
+   text	   data	    bss	    dec	    hex	filename
+    564	      0	   1568	   2132	    854	UART_Reg.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_Reg.list
+ 
+14:43:26 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'CLK_Config':
+../Src/main.c:28:14: error: 'RCC_TypeDef' has no member named 'APN2ENR'; did you mean 'APB2ENR'?
+   28 |         RCC->APN2ENR |= 1<<2;   //enable GPIOA
+      |              ^~~~~~~
+      |              APB2ENR
+../Src/main.c: In function 'USART2_Config':
+../Src/main.c:47:9: error: 'USART2_' undeclared (first use in this function); did you mean 'USART2'?
+   47 |         USART2_->CR1 |= 1<<13;  //enable USART
+      |         ^~~~~~~
+      |         USART2
+../Src/main.c:47:9: note: each undeclared identifier is reported only once for each function it appears in
+../Src/main.c: In function 'main':
+../Src/main.c:74:26: warning: statement with no effect [-Wunused-value]
+   74 |                         i==0;
+      |                         ~^~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+14:43:42 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'USART2_Config':
+../Src/main.c:47:9: error: 'USART2_' undeclared (first use in this function); did you mean 'USART2'?
+   47 |         USART2_->CR1 |= 1<<13;  //enable USART
+      |         ^~~~~~~
+      |         USART2
+../Src/main.c:47:9: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+14:43:59 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "UART_Reg.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\lvh\Local\ST\LocalProj\UART_Reg\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_Reg.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_Reg.elf
+ 
+arm-none-eabi-size  UART_Reg.elf 
+arm-none-eabi-objdump -h -S UART_Reg.elf  > "UART_Reg.list"
+   text	   data	    bss	    dec	    hex	filename
+   1092	      0	   1568	   2660	    a64	UART_Reg.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_Reg.list
+ 
+14:44:27 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc -o "UART_Reg.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\lvh\Local\ST\LocalProj\UART_Reg\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_Reg.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_Reg.elf
+ 
+arm-none-eabi-size  UART_Reg.elf 
+arm-none-eabi-objdump -h -S UART_Reg.elf  > "UART_Reg.list"
+arm-none-eabi-objcopy  -O ihex UART_Reg.elf  "UART_Reg.hex"
+   text	   data	    bss	    dec	    hex	filename
+   1092	      0	   1568	   2660	    a64	UART_Reg.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_Reg.list
+Finished building: UART_Reg.hex
+ 
+ 
+14:50:48 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "UART_Reg.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\lvh\Local\ST\LocalProj\UART_Reg\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_Reg.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_Reg.elf
+ 
+arm-none-eabi-size  UART_Reg.elf 
+arm-none-eabi-objdump -h -S UART_Reg.elf  > "UART_Reg.list"
+arm-none-eabi-objcopy  -O ihex UART_Reg.elf  "UART_Reg.hex"
+   text	   data	    bss	    dec	    hex	filename
+   1104	      0	   1568	   2672	    a70	UART_Reg.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_Reg.list
+Finished building: UART_Reg.hex
+ 
+ 
+14:52:19 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "UART_Reg.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\lvh\Local\ST\LocalProj\UART_Reg\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_Reg.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_Reg.elf
+ 
+arm-none-eabi-size  UART_Reg.elf 
+arm-none-eabi-objdump -h -S UART_Reg.elf  > "UART_Reg.list"
+arm-none-eabi-objcopy  -O ihex UART_Reg.elf  "UART_Reg.hex"
+   text	   data	    bss	    dec	    hex	filename
+   1104	      0	   1568	   2672	    a70	UART_Reg.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_Reg.list
+Finished building: UART_Reg.hex
+ 
+ 
+14:52:30 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-size  UART_Reg.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1104	      0	   1568	   2672	    a70	UART_Reg.elf
+Finished building: default.size.stdout
+ 
+14:55:29 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "UART_Reg.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\lvh\Local\ST\LocalProj\UART_Reg\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_Reg.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_Reg.elf
+ 
+arm-none-eabi-size  UART_Reg.elf 
+arm-none-eabi-objdump -h -S UART_Reg.elf  > "UART_Reg.list"
+   text	   data	    bss	    dec	    hex	filename
+   1092	      0	   1568	   2660	    a64	UART_Reg.elf
+arm-none-eabi-objcopy  -O ihex UART_Reg.elf  "UART_Reg.hex"
+Finished building: default.size.stdout
+ 
+Finished building: UART_Reg.list
+Finished building: UART_Reg.hex
+ 
+ 
+14:59:05 **** Incremental Build of configuration Debug for project UART_Reg ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C6Tx -c -I../Inc -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/CoreSupport" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/CMSIS/CM3/DeviceSupport/ST/STM32F10x" -I"C:/Users/lvh/Local/ST/LocalProj/UART_Reg/STM32F10x_StdPeriph_Driver/inc" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "UART_Reg.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\lvh\Local\ST\LocalProj\UART_Reg\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_Reg.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_Reg.elf
+ 
+arm-none-eabi-size  UART_Reg.elf 
+arm-none-eabi-objdump -h -S UART_Reg.elf  > "UART_Reg.list"
+arm-none-eabi-objcopy  -O ihex UART_Reg.elf  "UART_Reg.hex"
+   text	   data	    bss	    dec	    hex	filename
+   1064	      0	   1568	   2632	    a48	UART_Reg.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_Reg.list
+Finished building: UART_Reg.hex
+ 
+ 

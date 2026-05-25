@@ -1,0 +1,25 @@
+
+
+#include <stdint.h>
+
+#include "stm32f10x.h"
+
+void CLK_Config(void);
+void Systick_Config(void);
+void GPIO_Config(void);
+
+void CLK_Config(void){
+
+}
+void Systick_Config(void){
+	SysTick->LOAD = HSI_VALUE/1000;
+}
+void GPIO_Config(void){
+
+}
+
+int main(void){
+
+	//
+
+}

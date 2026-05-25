@@ -1,0 +1,27 @@
+
+
+#include <stdint.h>
+
+#include "stm32f10x.h"
+
+void CLK_Config(void);
+void Systick_Config(void);
+void GPIO_Config(void);
+
+void CLK_Config(void){
+
+}
+void Systick_Config(void){
+	SysTick->VAL = 0;
+	SysTick->LOAD = 8000;
+	SysTick->CTRL |= (uint32_t)0x01;
+}
+void GPIO_Config(void){
+
+}
+
+int main(void){
+
+	//
+
+}
